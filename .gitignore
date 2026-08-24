@@ -1,0 +1,29 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Common dependency / build directories across ecosystems
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+target/
+out/
+
+# Logs / temp
+*.log
+*.tmp
+.cache/
